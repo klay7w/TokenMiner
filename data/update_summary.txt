@@ -1,13 +1,11 @@
-date: 2026-11-28
+date: 2026-11-29
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
 offers_by_confidence: {'official': 18}
-models: 637
+models: 636
 free_models: 14
-changes: 5
-change: Free model removed: inclusionai/ling-3.2-flash:free (openrouter)
+changes: 3
 change: DeepInfra: watch page changed: https://deepinfra.com
 change: Mistral AI: watch page changed: https://mistral.ai/pricing
 change: NVIDIA Build (NIM APIs): watch page changed: https://build.nvidia.com/
-change: Requesty: watch page changed: https://requesty.ai
