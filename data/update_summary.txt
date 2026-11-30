@@ -1,11 +1,10 @@
-date: 2026-11-29
+date: 2026-11-30
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
 offers_by_confidence: {'official': 18}
-models: 636
+models: 633
 free_models: 14
-changes: 3
+changes: 2
+change: Cloudflare AI Gateway: watch page changed: https://developers.cloudflare.com/ai-gateway/
 change: DeepInfra: watch page changed: https://deepinfra.com
-change: Mistral AI: watch page changed: https://mistral.ai/pricing
-change: NVIDIA Build (NIM APIs): watch page changed: https://build.nvidia.com/
