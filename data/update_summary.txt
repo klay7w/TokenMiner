@@ -1,10 +1,13 @@
-date: 2026-11-30
+date: 2026-12-01
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
 offers_by_confidence: {'official': 18}
-models: 633
-free_models: 14
-changes: 2
-change: Cloudflare AI Gateway: watch page changed: https://developers.cloudflare.com/ai-gateway/
+models: 630
+free_models: 15
+changes: 5
+change: New free model: scaledown/toolcall:free (openrouter)
+change: Cerebras Inference: watch page changed: https://inference-docs.cerebras.ai/support/pricing
 change: DeepInfra: watch page changed: https://deepinfra.com
+change: NVIDIA Build (NIM APIs): watch page changed: https://build.nvidia.com/
+change: Requesty: watch page changed: https://requesty.ai
