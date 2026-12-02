@@ -87,7 +87,7 @@ _Insufficient evidence to recommend._
 
 ## Last Verified
 
-- Provider: 2026-12-01
-- Offer `zhipu-free-flash-models`: 2026-12-01
-- Offer `zhipu-new-user-token-package`: 2026-12-01
-- Offer `zhipu-referral-tokens`: 2026-12-01
+- Provider: 2026-12-02
+- Offer `zhipu-free-flash-models`: 2026-12-02
+- Offer `zhipu-new-user-token-package`: 2026-12-02
+- Offer `zhipu-referral-tokens`: 2026-12-02
