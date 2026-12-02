@@ -1,13 +1,14 @@
-date: 2026-12-01
+date: 2026-12-02
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
 offers_by_confidence: {'official': 18}
-models: 630
-free_models: 15
-changes: 5
-change: New free model: scaledown/toolcall:free (openrouter)
-change: Cerebras Inference: watch page changed: https://inference-docs.cerebras.ai/support/pricing
+models: 640
+free_models: 14
+changes: 6
+change: Free model removed: particle-ai/particle-1:free (openrouter)
+change: Cloudflare AI Gateway: watch page changed: https://developers.cloudflare.com/ai-gateway/
 change: DeepInfra: watch page changed: https://deepinfra.com
 change: NVIDIA Build (NIM APIs): watch page changed: https://build.nvidia.com/
-change: Requesty: watch page changed: https://requesty.ai
+change: Together AI: watch page changed: https://www.together.ai/pricing
+change: Zhipu AI (BigModel): watch page changed: https://docs.z.ai/guides/overview/pricing

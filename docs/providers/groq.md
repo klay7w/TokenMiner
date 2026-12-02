@@ -77,5 +77,5 @@ _Insufficient evidence to recommend._
 
 ## Last Verified
 
-- Provider: 2026-12-01
-- Offer `groq-free-plan`: 2026-12-01
+- Provider: 2026-12-02
+- Offer `groq-free-plan`: 2026-12-02
