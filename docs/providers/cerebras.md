@@ -77,5 +77,5 @@ _Insufficient evidence to recommend._
 
 ## Last Verified
 
-- Provider: 2026-12-04
-- Offer `cerebras-signup-credit`: 2026-12-04
+- Provider: 2026-12-05
+- Offer `cerebras-signup-credit`: 2026-12-05
