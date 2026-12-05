@@ -84,6 +84,6 @@ _Insufficient evidence to recommend._
 
 ## Last Verified
 
-- Provider: 2026-12-04
-- Offer `mistral-free-plan-credits`: 2026-12-04
-- Offer `mistral-student-pro`: 2026-12-04
+- Provider: 2026-12-05
+- Offer `mistral-free-plan-credits`: 2026-12-05
+- Offer `mistral-student-pro`: 2026-12-05
