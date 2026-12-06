@@ -84,5 +84,5 @@ Risk tags: ♾️ Permanent Free Tier
 
 ## Last Verified
 
-- Provider: 2026-12-05
-- Offer `tokenrouter-free-models`: 2026-12-05
+- Provider: 2026-12-06
+- Offer `tokenrouter-free-models`: 2026-12-06
