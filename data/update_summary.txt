@@ -1,10 +1,10 @@
-date: 2026-12-06
+date: 2026-12-07
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
 offers_by_confidence: {'official': 18}
 models: 633
-free_models: 17
+free_models: 16
 changes: 2
+change: Free model removed: baidu/ernie-5.5-flash-preview:free (openrouter)
 change: DeepInfra: watch page changed: https://deepinfra.com
-change: Mistral AI: watch page changed: https://mistral.ai/pricing
