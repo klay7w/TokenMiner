@@ -8,8 +8,8 @@ Multi-provider LLM API router. Aggregates hundreds of models behind an OpenAI-co
 
 ## Current Free Offers
 
-- **OpenRouter Free Models (16 models)** — type `free_tier`, value —, status `expired`, confidence `official` ⚠️ **Stale**
-  - 16 models are priced $0 per token, most carrying a ':free' id suffix. Free variants are subject to platform free-usage rate limits; current numbers are rendered dynamically on the limits page, so they are not recorded as fixed values. See https://openrouter.ai/docs/api-reference/limits.
+- **OpenRouter Free Models (15 models)** — type `free_tier`, value —, status `expired`, confidence `official` ⚠️ **Stale**
+  - 15 models are priced $0 per token, most carrying a ':free' id suffix. Free variants are subject to platform free-usage rate limits; current numbers are rendered dynamically on the limits page, so they are not recorded as fixed values. See https://openrouter.ai/docs/api-reference/limits.
   - Claim: https://openrouter.ai/models?max_price=0
   - Source: https://openrouter.ai/api/v1/models
 
@@ -23,7 +23,6 @@ Multi-provider LLM API router. Aggregates hundreds of models behind an OpenAI-co
 | Recursive: Flint Latest | #4 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/~recursive/flint-latest) |
 | Flint 1.1 | #5 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/recursive/flint-v1.1-20261202) |
 | Toolcall | #8 🔥 | 1M | 📝🛠️ | [↗](https://openrouter.ai/scaledown/toolcall-20261201) |
-| ERNIE-5.5-Flash-Preview | #36 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/baidu/ernie-5.5-flash-preview-20261110) |
 | LiquidAI: LFM3-1.7B | #46 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) |
 | Particle AI: Particle-1 | #58 🔥 | 1M | 📝🖼️🛠️👁️🧠 | [↗](https://openrouter.ai/particle-ai/particle-1-20261027) |
 | Nemotron 3.5 Super VL | #74 🔥 | 1M | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) |
@@ -46,7 +45,7 @@ Rank: 🏆 [LMArena](https://llmarena.ai) text-leaderboard rank · 🔥 [OpenRou
 ## Context Windows
 
 - Largest free-model context: **1M**
-- Free models with published context: 16 of 16
+- Free models with published context: 15 of 15
 
 ## Rate Limits
 
@@ -58,7 +57,7 @@ _No officially published rate-limit numbers recorded for free usage._
 
 ## Pros
 
-- 16 free model(s) available
+- 15 free model(s) available
 - long-context free models (≥200K)
 - free models with tool calling
 - free models with reasoning support
@@ -109,5 +108,5 @@ Risk tags: ♾️ Permanent Free Tier
 
 ## Last Verified
 
-- Provider: 2026-12-06
+- Provider: 2026-12-07
 - Offer `openrouter-free-models`: 2026-10-20 ⚠️ stale

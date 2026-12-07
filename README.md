@@ -2,7 +2,7 @@
 
 > Mine free AI models, API credits, tokens and developer deals.
 
-Auto-updated **2026-12-06** · 19 providers · 18 offers · 17 free models tracked
+Auto-updated **2026-12-07** · 19 providers · 18 offers · 16 free models tracked
 
 # 🔥 Best Free AI Deals Right Now
 
@@ -33,7 +33,6 @@ Auto-updated **2026-12-06** · 19 providers · 18 offers · 17 free models track
 | <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #4 🔥 | Recursive: Flint Latest | 262K | 📝 | [↗](https://openrouter.ai/~recursive/flint-latest) |
 | <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #5 🔥 | Flint 1.1 | 262K | 📝 | [↗](https://openrouter.ai/recursive/flint-v1.1-20261202) |
 | <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #8 🔥 | Toolcall | 1M | 📝 | [↗](https://openrouter.ai/scaledown/toolcall-20261201) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #36 🔥 | ERNIE-5.5-Flash-Preview | 1M | 📝 | [↗](https://openrouter.ai/baidu/ernie-5.5-flash-preview-20261110) |
 | <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #46 🔥 | LiquidAI: LFM3-1.7B | 262K | 📝 | [↗](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) |
 | <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #58 🔥 | Particle AI: Particle-1 | 1M | 📝🖼️ | [↗](https://openrouter.ai/particle-ai/particle-1-20261027) |
 | <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #74 🔥 | Nemotron 3.5 Super VL | 1M | 📝🖼️🎬 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) |
@@ -55,17 +54,17 @@ Rate limits are rarely published; see provider pages. API compatibility: OpenRou
 
 | Provider | Amount | Requirement | Verified | Claim |
 |---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=cerebras.ai&sz=32" width="16" valign="middle"> [Cerebras Inference](docs/providers/cerebras.md) | $5 once | New users | 2026-12-06 | [Claim](https://cloud.cerebras.ai) |
-| <img src="https://www.google.com/s2/favicons?domain=fireworks.ai&sz=32" width="16" valign="middle"> [Fireworks AI](docs/providers/fireworks.md) | $1 once | New users | 2026-12-06 | [Claim](https://fireworks.ai/pricing) |
-| <img src="https://www.google.com/s2/favicons?domain=huggingface.co&sz=32" width="16" valign="middle"> [Hugging Face Inference Providers](docs/providers/huggingface.md) | $0.1/mo ♻️ | Account | 2026-12-06 | [Claim](https://huggingface.co) |
-| <img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=32" width="16" valign="middle"> [Mistral AI](docs/providers/mistral.md) | $10/mo ♻️ | Account | 2026-12-06 | [Claim](https://mistral.ai/pricing) |
-| <img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=32" width="16" valign="middle"> [Mistral AI](docs/providers/mistral.md) | $5.99/mo ♻️ | New users · 🎓 Student · 💳 Card | 2026-12-06 | [Claim](https://mistral.ai/pricing) |
-| <img src="https://www.google.com/s2/favicons?domain=platform.kimi.com&sz=32" width="16" valign="middle"> [Moonshot AI (Kimi Open Platform)](docs/providers/moonshot.md) | 15 USD once | New users | 2026-12-06 | [Claim](https://platform.kimi.com/console) |
+| <img src="https://www.google.com/s2/favicons?domain=cerebras.ai&sz=32" width="16" valign="middle"> [Cerebras Inference](docs/providers/cerebras.md) | $5 once | New users | 2026-12-07 | [Claim](https://cloud.cerebras.ai) |
+| <img src="https://www.google.com/s2/favicons?domain=fireworks.ai&sz=32" width="16" valign="middle"> [Fireworks AI](docs/providers/fireworks.md) | $1 once | New users | 2026-12-07 | [Claim](https://fireworks.ai/pricing) |
+| <img src="https://www.google.com/s2/favicons?domain=huggingface.co&sz=32" width="16" valign="middle"> [Hugging Face Inference Providers](docs/providers/huggingface.md) | $0.1/mo ♻️ | Account | 2026-12-07 | [Claim](https://huggingface.co) |
+| <img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=32" width="16" valign="middle"> [Mistral AI](docs/providers/mistral.md) | $10/mo ♻️ | Account | 2026-12-07 | [Claim](https://mistral.ai/pricing) |
+| <img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=32" width="16" valign="middle"> [Mistral AI](docs/providers/mistral.md) | $5.99/mo ♻️ | New users · 🎓 Student · 💳 Card | 2026-12-07 | [Claim](https://mistral.ai/pricing) |
+| <img src="https://www.google.com/s2/favicons?domain=platform.kimi.com&sz=32" width="16" valign="middle"> [Moonshot AI (Kimi Open Platform)](docs/providers/moonshot.md) | 15 USD once | New users | 2026-12-07 | [Claim](https://platform.kimi.com/console) |
 | <img src="https://www.google.com/s2/favicons?domain=siliconflow.com&sz=32" width="16" valign="middle"> [SiliconFlow](docs/providers/siliconflow.md) | 16 USD once | Account | 2026-09-21 | [Claim](https://cloud.siliconflow.cn) |
 | <img src="https://www.google.com/s2/favicons?domain=siliconflow.com&sz=32" width="16" valign="middle"> [SiliconFlow](docs/providers/siliconflow.md) | 14 USD once | New users | 2026-11-24 | [Claim](https://cloud.siliconflow.cn) |
 | <img src="https://www.google.com/s2/favicons?domain=cloud.tencent.com&sz=32" width="16" valign="middle"> [Tencent Hunyuan](docs/providers/tencent-hunyuan.md) | First activation of the Hunyuan text ser… | New users | 2026-09-21 | [Claim](https://console.cloud.tencent.com) |
-| <img src="https://www.google.com/s2/favicons?domain=bigmodel.cn&sz=32" width="16" valign="middle"> [Zhipu AI (BigModel)](docs/providers/zhipu.md) | Invited new users receive a "2500 万 Toke… | New users | 2026-12-06 | [Claim](https://bigmodel.cn/console) |
-| <img src="https://www.google.com/s2/favicons?domain=bigmodel.cn&sz=32" width="16" valign="middle"> [Zhipu AI (BigModel)](docs/providers/zhipu.md) | 58 USD/mo ♻️ | Account | 2026-12-06 | [Claim](https://bigmodel.cn/console) |
+| <img src="https://www.google.com/s2/favicons?domain=bigmodel.cn&sz=32" width="16" valign="middle"> [Zhipu AI (BigModel)](docs/providers/zhipu.md) | Invited new users receive a "2500 万 Toke… | New users | 2026-12-07 | [Claim](https://bigmodel.cn/console) |
+| <img src="https://www.google.com/s2/favicons?domain=bigmodel.cn&sz=32" width="16" valign="middle"> [Zhipu AI (BigModel)](docs/providers/zhipu.md) | 58 USD/mo ♻️ | Account | 2026-12-07 | [Claim](https://bigmodel.cn/console) |
 
 # 💻 Best Free Models for Coding
 
@@ -76,12 +75,11 @@ Rate limits are rarely published; see provider pages. API compatibility: OpenRou
 🥉 **[Tinsel Alpha](https://openrouter.ai/stealth/tinsel-alpha)** · 1M ctx · 📝🖼️🎬🔊🛠️👁️🧠 · #1 🔥 · OpenRouter
 
 <details>
-<summary><b>More tool-calling free models (11)</b></summary>
+<summary><b>More tool-calling free models (10)</b></summary>
 
 - [Recursive: Flint Latest](https://openrouter.ai/~recursive/flint-latest) — 262K
 - [Flint 1.1](https://openrouter.ai/recursive/flint-v1.1-20261202) — 262K
 - [Toolcall](https://openrouter.ai/scaledown/toolcall-20261201) — 1M
-- [ERNIE-5.5-Flash-Preview](https://openrouter.ai/baidu/ernie-5.5-flash-preview-20261110) — 1M
 - [LiquidAI: LFM3-1.7B](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) — 262K
 - [Particle AI: Particle-1](https://openrouter.ai/particle-ai/particle-1-20261027) — 1M
 - [Nemotron 3.5 Super VL](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) — 1M
@@ -103,11 +101,10 @@ Rate limits are rarely published; see provider pages. API compatibility: OpenRou
 🥉 **[Tinsel Alpha](https://openrouter.ai/stealth/tinsel-alpha)** · 1M ctx · 📝🖼️🎬🔊🛠️👁️🧠 · #1 🔥 · OpenRouter
 
 <details>
-<summary><b>More reasoning free models (10)</b></summary>
+<summary><b>More reasoning free models (9)</b></summary>
 
 - [Recursive: Flint Latest](https://openrouter.ai/~recursive/flint-latest) — 262K
 - [Flint 1.1](https://openrouter.ai/recursive/flint-v1.1-20261202) — 262K
-- [ERNIE-5.5-Flash-Preview](https://openrouter.ai/baidu/ernie-5.5-flash-preview-20261110) — 1M
 - [LiquidAI: LFM3-1.7B](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) — 262K
 - [Particle AI: Particle-1](https://openrouter.ai/particle-ai/particle-1-20261027) — 1M
 - [Nemotron 3.5 Super VL](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) — 1M
@@ -122,8 +119,8 @@ Rate limits are rarely published; see provider pages. API compatibility: OpenRou
 
 # 🕒 Recently Changed
 
-2026-12-06: DeepInfra: watch page changed: https://deepinfra.com  
-2026-12-06: Mistral AI: watch page changed: https://mistral.ai/pricing
+2026-12-07: Free model removed: baidu/ernie-5.5-flash-preview:free (openrouter)  
+2026-12-07: DeepInfra: watch page changed: https://deepinfra.com
 
 Full history in [CHANGELOG.md](CHANGELOG.md).
 

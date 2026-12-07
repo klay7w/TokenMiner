@@ -77,5 +77,5 @@ _Insufficient evidence to recommend._
 
 ## Last Verified
 
-- Provider: 2026-12-06
-- Offer `google-ai-studio-free-tier`: 2026-12-06
+- Provider: 2026-12-07
+- Offer `google-ai-studio-free-tier`: 2026-12-07
