@@ -1,10 +1,13 @@
-date: 2026-12-07
+date: 2026-12-08
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
 offers_by_confidence: {'official': 18}
-models: 633
+models: 648
 free_models: 16
-changes: 2
-change: Free model removed: baidu/ernie-5.5-flash-preview:free (openrouter)
+changes: 5
+change: Cerebras Inference: watch page changed: https://inference-docs.cerebras.ai/support/pricing
 change: DeepInfra: watch page changed: https://deepinfra.com
+change: Hugging Face Inference Providers: watch page changed: https://huggingface.co/docs/inference-providers/pricing
+change: NVIDIA Build (NIM APIs): watch page changed: https://build.nvidia.com/
+change: Zhipu AI (BigModel): watch page changed: https://docs.bigmodel.cn/cn/update/promotion
