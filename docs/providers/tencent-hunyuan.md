@@ -79,5 +79,5 @@ _Insufficient evidence to recommend._
 
 ## Last Verified
 
-- Provider: 2026-12-09
+- Provider: 2026-12-10
 - Offer `tencent-hunyuan-signup-pack`: 2026-09-21 ⚠️ stale
