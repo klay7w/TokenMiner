@@ -1,7 +1,7 @@
 {
   "cerebras": {
     "https://inference-docs.cerebras.ai/support/pricing": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "62d5a37c390ce96c7fa82950107ee3a1122e9a35c304778649a44fcfaa08878e",
       "keywords": [
         "$5",
@@ -16,7 +16,7 @@
   },
   "cloudflare-ai-gateway": {
     "https://developers.cloudflare.com/ai-gateway/": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "446920be8cd4134f8b75a0445064e53006d6a5a521f42e83c081b3e08dafd757",
       "keywords": [
         "developer",
@@ -27,10 +27,9 @@
   },
   "deepinfra": {
     "https://deepinfra.com": {
-      "checked": "2026-12-10",
-      "hash": "a7d087edaba939de8215b09afbca65f57be03b91d23417f7c2f3f0720f6b64e5",
+      "checked": "2026-12-11",
+      "hash": "cefe115d0a990dd284db3f3d7e2dabd7cbff7849a152925bbff986fb3d7ad1fa",
       "keywords": [
-        "$10",
         "$5",
         "developer",
         "token"
@@ -40,7 +39,7 @@
   },
   "deepseek": {
     "https://api-docs.deepseek.com/zh-cn/quick_start/pricing": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "4e52f50acd4ce442b48d660651414dbf7a9c4077355ea495175ebbee99307182",
       "keywords": [
         "token"
@@ -50,8 +49,8 @@
   },
   "fireworks": {
     "https://fireworks.ai/pricing": {
-      "checked": "2026-12-10",
-      "hash": "5e04fbcf21238af75668ffe438b86497e1fb4a6e79bc636fb19929ec625068b9",
+      "checked": "2026-12-11",
+      "hash": "45a89d6226b5b0191e614559551b69001616440a9e7ee713c105b8ccc3a1da27",
       "keywords": [
         "$10",
         "$20",
@@ -66,7 +65,7 @@
   },
   "google-ai-studio": {
     "https://ai.google.dev/gemini-api/docs/pricing": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "2976b325a79a29579168926b1aa1ec73a563a06aa86b92a0ed79e192acb9698f",
       "keywords": [
         "developer"
@@ -74,7 +73,7 @@
       "status": 200
     },
     "https://ai.google.dev/gemini-api/docs/rate-limits": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "c298112b5bfddc0110f5f029729165b7faec8841380077375e434b6f0a613e9e",
       "keywords": [],
       "status": 200
@@ -82,7 +81,7 @@
   },
   "groq": {
     "https://console.groq.com/docs/rate-limits": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "0fce1a09a954911a1fc939c07d3ba62efb69c99e981b6a5c2906825175a0d22b",
       "keywords": [
         "developer",
@@ -94,7 +93,7 @@
   },
   "huggingface": {
     "https://huggingface.co/docs/inference-providers/pricing": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "cbe807a3361f06848304af19417e9d9dc529497f095c45f006f7a22c3b065b81",
       "keywords": [
         "credit",
@@ -107,7 +106,7 @@
   },
   "mistral": {
     "https://mistral.ai/pricing": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "67778ed9830260ba759330a97df14dca04df21271b2eae11a572384bf97a80ff",
       "keywords": [
         "$5",
@@ -120,7 +119,7 @@
   },
   "moonshot": {
     "https://platform.kimi.com/docs/guide/account-and-payments": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "8a17d686b437145f8fd40fd7cab9788a10d777acc6874dca24f14848f85ca94b",
       "keywords": [
         "token"
@@ -130,7 +129,7 @@
   },
   "nvidia": {
     "https://build.nvidia.com/": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "e49cd034f2692925a5f141c9aa16153ad34f4aad8ca9bc33054f1efe24bfc40e",
       "keywords": [
         "free"
@@ -140,7 +139,7 @@
   },
   "portkey": {
     "https://portkey.ai": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "aa45c58514bcc98af245e5ba66a1fa4ee613fee1ccdbff1083ceb9b23c1ebed1",
       "keywords": [
         "developer",
@@ -151,8 +150,8 @@
   },
   "requesty": {
     "https://requesty.ai": {
-      "checked": "2026-12-10",
-      "hash": "15b397169e1ca325ef3ba3ff92541ef89bb4fed21d0702bc9c36d0a18df8ead4",
+      "checked": "2026-12-11",
+      "hash": "f5ec192b666d0c288ed2db2a916292b3442b1df889666e147f90852db944c811",
       "keywords": [
         "$10",
         "$5",
@@ -165,7 +164,7 @@
   },
   "siliconflow": {
     "https://siliconflow.com": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "3e939feb8a0935b637a68cd5603b923cd07a9f4db1e33e4ed2bfaa1ed9513cfe",
       "keywords": [
         "developer",
@@ -177,7 +176,7 @@
   },
   "tencent-hunyuan": {
     "https://cloud.tencent.com/document/product/1729/97731": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "22a08a78579f9e146aa80cb8aca7917fe0995b8071328bfdaed01c08a913a272",
       "keywords": [
         "token"
@@ -187,8 +186,8 @@
   },
   "together": {
     "https://www.together.ai/pricing": {
-      "checked": "2026-12-10",
-      "hash": "bfd467ca5faa5fa9f002113be1e4ef42cf63c5a31de8c2ab92dde6600c54d761",
+      "checked": "2026-12-11",
+      "hash": "3a4541251587f258453e7e15ab1ef9c9e255503a2932a01f2b240a8928974443",
       "keywords": [
         "$10",
         "$20",
@@ -204,7 +203,7 @@
   },
   "zhipu": {
     "https://docs.bigmodel.cn/cn/update/promotion": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "b5fa43ce4fe383bf63d66c9f6e563acb38b6d68c6566c120bf4197c795891c72",
       "keywords": [
         "developer",
@@ -213,7 +212,7 @@
       "status": 200
     },
     "https://docs.z.ai/guides/overview/pricing": {
-      "checked": "2026-12-10",
+      "checked": "2026-12-11",
       "hash": "2546f4a4754b37e29f5bb573a313d8a884795d2e74106a1b7e54bdec185c94c3",
       "keywords": [
         "developer",

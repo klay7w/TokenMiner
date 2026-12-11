@@ -77,5 +77,5 @@ _Insufficient evidence to recommend._
 
 ## Last Verified
 
-- Provider: 2026-12-10
-- Offer `fireworks-signup-credit`: 2026-12-10
+- Provider: 2026-12-11
+- Offer `fireworks-signup-credit`: 2026-12-11
