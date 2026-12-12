@@ -79,5 +79,5 @@ _Insufficient evidence to recommend._
 
 ## Last Verified
 
-- Provider: 2026-12-11
-- Offer `moonshot-realname-voucher`: 2026-12-11
+- Provider: 2026-12-12
+- Offer `moonshot-realname-voucher`: 2026-12-12
