@@ -107,5 +107,5 @@ Risk tags: ♾️ Permanent Free Tier
 
 ## Last Verified
 
-- Provider: 2026-12-12
+- Provider: 2026-12-13
 - Offer `openrouter-free-models`: 2026-10-20 ⚠️ stale

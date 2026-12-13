@@ -77,5 +77,5 @@ _Insufficient evidence to recommend._
 
 ## Last Verified
 
-- Provider: 2026-12-12
-- Offer `nvidia-free-inference`: 2026-12-12
+- Provider: 2026-12-13
+- Offer `nvidia-free-inference`: 2026-12-13

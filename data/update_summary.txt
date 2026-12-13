@@ -1,12 +1,9 @@
-date: 2026-12-12
+date: 2026-12-13
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
 offers_by_confidence: {'official': 18}
 models: 633
 free_models: 15
-changes: 4
-change: Cerebras Inference: watch page changed: https://inference-docs.cerebras.ai/support/pricing
-change: Cloudflare AI Gateway: watch page changed: https://developers.cloudflare.com/ai-gateway/
+changes: 1
 change: DeepInfra: watch page changed: https://deepinfra.com
-change: Together AI: watch page changed: https://www.together.ai/pricing
