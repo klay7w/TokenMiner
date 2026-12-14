@@ -1,9 +1,15 @@
-date: 2026-12-13
+date: 2026-12-14
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
 offers_by_confidence: {'official': 18}
-models: 633
-free_models: 15
-changes: 1
+models: 639
+free_models: 17
+changes: 7
+change: New free model: z-ai/glm-5.3:free (openrouter)
+change: New free model: ~z-ai/glm-latest:free (openrouter)
 change: DeepInfra: watch page changed: https://deepinfra.com
+change: DeepSeek: watch page changed: https://api-docs.deepseek.com/zh-cn/quick_start/pricing
+change: Groq: watch page changed: https://console.groq.com/docs/rate-limits
+change: Mistral AI: watch page changed: https://mistral.ai/pricing
+change: Moonshot AI (Kimi Open Platform): watch page changed: https://platform.kimi.com/docs/guide/account-and-payments
