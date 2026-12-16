@@ -1,15 +1,20 @@
-date: 2026-12-14
+date: 2026-12-16
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
 offers_by_confidence: {'official': 18}
-models: 639
-free_models: 17
-changes: 7
-change: New free model: z-ai/glm-5.3:free (openrouter)
-change: New free model: ~z-ai/glm-latest:free (openrouter)
+models: 646
+free_models: 20
+changes: 12
+change: New free model: google/lyria-4 (openrouter)
+change: New free model: scaledown/toolcall-fast:free (openrouter)
+change: New free model: deepseek/deepseek-v4.1-flash-1214-free (tokenrouter)
+change: New free model: z-ai/glm-5.3-flash-free (tokenrouter)
+change: Free model removed: meta/muse-ember-1.1:free (openrouter)
 change: DeepInfra: watch page changed: https://deepinfra.com
-change: DeepSeek: watch page changed: https://api-docs.deepseek.com/zh-cn/quick_start/pricing
-change: Groq: watch page changed: https://console.groq.com/docs/rate-limits
-change: Mistral AI: watch page changed: https://mistral.ai/pricing
-change: Moonshot AI (Kimi Open Platform): watch page changed: https://platform.kimi.com/docs/guide/account-and-payments
+change: Fireworks AI: watch page changed: https://fireworks.ai/pricing
+change: Hugging Face Inference Providers: watch page changed: https://huggingface.co/docs/inference-providers/pricing
+change: NVIDIA Build (NIM APIs): watch page changed: https://build.nvidia.com/
+change: SiliconFlow: watch page changed: https://siliconflow.com
+change: Tencent Hunyuan: watch page changed: https://cloud.tencent.com/document/product/1729/97731
+change: Together AI: watch page changed: https://www.together.ai/pricing

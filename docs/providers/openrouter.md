@@ -8,8 +8,8 @@ Multi-provider LLM API router. Aggregates hundreds of models behind an OpenAI-co
 
 ## Current Free Offers
 
-- **OpenRouter Free Models (16 models)** — type `free_tier`, value —, status `expired`, confidence `official` ⚠️ **Stale**
-  - 16 models are priced $0 per token, most carrying a ':free' id suffix. Free variants are subject to platform free-usage rate limits; current numbers are rendered dynamically on the limits page, so they are not recorded as fixed values. See https://openrouter.ai/docs/api-reference/limits.
+- **OpenRouter Free Models (17 models)** — type `free_tier`, value —, status `expired`, confidence `official` ⚠️ **Stale**
+  - 17 models are priced $0 per token, most carrying a ':free' id suffix. Free variants are subject to platform free-usage rate limits; current numbers are rendered dynamically on the limits page, so they are not recorded as fixed values. See https://openrouter.ai/docs/api-reference/limits.
   - Claim: https://openrouter.ai/models?max_price=0
   - Source: https://openrouter.ai/api/v1/models
 
@@ -17,22 +17,23 @@ Multi-provider LLM API router. Aggregates hundreds of models behind an OpenAI-co
 
 | Model | Rank | Ctx | Caps | Link |
 |---|---|---|---|---|
-| Gemma 4 31B | #84 🏆 | 262K | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/google/gemma-4-31b-it-20260402) |
-| Gemma 4 26B A4B | #107 🏆 | 262K | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/google/gemma-4-26b-a4b-it-20260403) |
-| Muse Ember 1.1 | #5 🔥 | 1M | 📝🖼️🎬🔊🛠️👁️🧠 | [↗](https://openrouter.ai/meta/muse-ember-1.1-20261208) |
-| Recursive: Flint Latest | #9 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/~recursive/flint-latest) |
-| Flint 1.1 | #10 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/recursive/flint-v1.1-20261202) |
-| Toolcall | #14 🔥 | 1M | 📝🛠️ | [↗](https://openrouter.ai/scaledown/toolcall-20261201) |
-| LiquidAI: LFM3-1.7B | #54 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) |
-| Nemotron 3.5 Super VL | #81 🔥 | 1M | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) |
-| Z.ai: GLM Latest | #164 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/~z-ai/glm-latest) |
-| Z.ai: GLM 5.3 | #168 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/z-ai/glm-5.3-20260816) |
-| Nemotron 3.5 Lightning | #180 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-lightning-20260807) |
-| Nemotron 3 Ultra | #232 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b-20260604) |
-| Nemotron 3 Nano Omni | #251 🔥 | 256K | 📝🖼️🎬🔊🛠️👁️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428) |
-| Lyria 3 Pro Preview | #286 🔥 | 1M | 📝🖼️🔊👁️ | [↗](https://openrouter.ai/google/lyria-3-pro-preview-20260330) |
-| Lyria 3 Clip Preview | #287 🔥 | 1M | 📝🖼️🔊👁️ | [↗](https://openrouter.ai/google/lyria-3-clip-preview-20260330) |
-| Free Models Router | #468 🔥 | 200K | 📝🖼️🛠️👁️🧠 | [↗](https://openrouter.ai/openrouter/free) |
+| Gemma 4 31B | #86 🏆 | 262K | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/google/gemma-4-31b-it-20260402) |
+| Gemma 4 26B A4B | #109 🏆 | 262K | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/google/gemma-4-26b-a4b-it-20260403) |
+| Lyria 4 | #1 🔥 | 1M | 📝🔊 | [↗](https://openrouter.ai/google/lyria-4-20261215) |
+| Toolcall Fast | #4 🔥 | 100K | 📝🛠️ | [↗](https://openrouter.ai/scaledown/toolcall-fast-20261215) |
+| Recursive: Flint Latest | #14 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/~recursive/flint-latest) |
+| Flint 1.1 | #15 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/recursive/flint-v1.1-20261202) |
+| Toolcall | #19 🔥 | 1M | 📝🛠️ | [↗](https://openrouter.ai/scaledown/toolcall-20261201) |
+| LiquidAI: LFM3-1.7B | #59 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) |
+| Nemotron 3.5 Super VL | #86 🔥 | 1M | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) |
+| Z.ai: GLM Latest | #168 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/~z-ai/glm-latest) |
+| Z.ai: GLM 5.3 | #172 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/z-ai/glm-5.3-20260816) |
+| Nemotron 3.5 Lightning | #184 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-lightning-20260807) |
+| Nemotron 3 Ultra | #236 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b-20260604) |
+| Nemotron 3 Nano Omni | #255 🔥 | 256K | 📝🖼️🎬🔊🛠️👁️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428) |
+| Lyria 3 Pro Preview | #290 🔥 | 1M | 📝🖼️🔊👁️ | [↗](https://openrouter.ai/google/lyria-3-pro-preview-20260330) |
+| Lyria 3 Clip Preview | #291 🔥 | 1M | 📝🖼️🔊👁️ | [↗](https://openrouter.ai/google/lyria-3-clip-preview-20260330) |
+| Free Models Router | #472 🔥 | 200K | 📝🖼️🛠️👁️🧠 | [↗](https://openrouter.ai/openrouter/free) |
 
 Rank: 🏆 [LMArena](https://llmarena.ai) text-leaderboard rank · 🔥 [OpenRouter](https://openrouter.ai) weekly usage rank · — unranked
 
@@ -46,7 +47,7 @@ Rank: 🏆 [LMArena](https://llmarena.ai) text-leaderboard rank · 🔥 [OpenRou
 ## Context Windows
 
 - Largest free-model context: **1M**
-- Free models with published context: 16 of 16
+- Free models with published context: 17 of 17
 
 ## Rate Limits
 
@@ -58,7 +59,7 @@ _No officially published rate-limit numbers recorded for free usage._
 
 ## Pros
 
-- 16 free model(s) available
+- 17 free model(s) available
 - long-context free models (≥200K)
 - free models with tool calling
 - free models with reasoning support
@@ -109,5 +110,5 @@ Risk tags: ♾️ Permanent Free Tier
 
 ## Last Verified
 
-- Provider: 2026-12-14
+- Provider: 2026-12-16
 - Offer `openrouter-free-models`: 2026-10-20 ⚠️ stale

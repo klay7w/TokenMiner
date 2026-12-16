@@ -2,13 +2,13 @@
 
 > Mine free AI models, API credits, tokens and developer deals.
 
-Auto-updated **2026-12-14** · 19 providers · 18 offers · 17 free models tracked
+Auto-updated **2026-12-16** · 19 providers · 18 offers · 20 free models tracked
 
 # 🔥 Best Free AI Deals Right Now
 
 | # | Provider | Deal | Best Model | Ctx | Score | Get |
 |---|---|---|---|---|---|---|
-| 1 | <img src="https://www.google.com/s2/favicons?domain=tokenrouter.com&sz=32" width="16" valign="middle"> [TokenRouter](docs/providers/tokenrouter.md) | 1 free model ♾️ | [deepseek-v4.1-flash-1017-free](https://tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/) | — | 65 C | [→](https://tokenrouter.com/models) |
+| 1 | <img src="https://www.google.com/s2/favicons?domain=tokenrouter.com&sz=32" width="16" valign="middle"> [TokenRouter](docs/providers/tokenrouter.md) | 3 free models ♾️ | [deepseek-v4.1-flash-1017-free](https://tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/) | — | 65 C | [→](https://tokenrouter.com/models) |
 | 2 | <img src="https://www.google.com/s2/favicons?domain=huggingface.co&sz=32" width="16" valign="middle"> [Hugging Face Inference Providers](docs/providers/huggingface.md) | $0.1/mo ♻️ | — | — | 51 D | [→](https://huggingface.co) |
 | 3 | <img src="https://www.google.com/s2/favicons?domain=bigmodel.cn&sz=32" width="16" valign="middle"> [Zhipu AI (BigModel)](docs/providers/zhipu.md) | $0/mo ♻️ | — | — | 51 D | [→](https://bigmodel.cn/console) |
 | 4 | <img src="https://www.google.com/s2/favicons?domain=bigmodel.cn&sz=32" width="16" valign="middle"> [Zhipu AI (BigModel)](docs/providers/zhipu.md) | Signup credit 🎁 | — | — | 51 D | [→](https://bigmodel.cn/console) |
@@ -27,23 +27,26 @@ Auto-updated **2026-12-14** · 19 providers · 18 offers · 17 free models track
 
 | Provider | Rank | Model | Ctx | Caps | Link |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #84 🏆 | Gemma 4 31B | 262K | 📝🖼️🎬 | [↗](https://openrouter.ai/google/gemma-4-31b-it-20260402) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #107 🏆 | Gemma 4 26B A4B | 262K | 📝🖼️🎬 | [↗](https://openrouter.ai/google/gemma-4-26b-a4b-it-20260403) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #5 🔥 | Muse Ember 1.1 | 1M | 📝🖼️🎬🔊 | [↗](https://openrouter.ai/meta/muse-ember-1.1-20261208) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #9 🔥 | Recursive: Flint Latest | 262K | 📝 | [↗](https://openrouter.ai/~recursive/flint-latest) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #10 🔥 | Flint 1.1 | 262K | 📝 | [↗](https://openrouter.ai/recursive/flint-v1.1-20261202) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #14 🔥 | Toolcall | 1M | 📝 | [↗](https://openrouter.ai/scaledown/toolcall-20261201) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #54 🔥 | LiquidAI: LFM3-1.7B | 262K | 📝 | [↗](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #81 🔥 | Nemotron 3.5 Super VL | 1M | 📝🖼️🎬 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #164 🔥 | Z.ai: GLM Latest | 1M | 📝 | [↗](https://openrouter.ai/~z-ai/glm-latest) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #168 🔥 | Z.ai: GLM 5.3 | 1M | 📝 | [↗](https://openrouter.ai/z-ai/glm-5.3-20260816) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #180 🔥 | Nemotron 3.5 Lightning | 1M | 📝 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-lightning-20260807) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #232 🔥 | Nemotron 3 Ultra | 1M | 📝 | [↗](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b-20260604) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #251 🔥 | Nemotron 3 Nano Omni | 256K | 📝🖼️🎬🔊 | [↗](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #286 🔥 | Lyria 3 Pro Preview | 1M | 📝🖼️🔊 | [↗](https://openrouter.ai/google/lyria-3-pro-preview-20260330) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #287 🔥 | Lyria 3 Clip Preview | 1M | 📝🖼️🔊 | [↗](https://openrouter.ai/google/lyria-3-clip-preview-20260330) |
-| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #468 🔥 | Free Models Router | 200K | 📝🖼️ | [↗](https://openrouter.ai/openrouter/free) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #86 🏆 | Gemma 4 31B | 262K | 📝🖼️🎬 | [↗](https://openrouter.ai/google/gemma-4-31b-it-20260402) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #109 🏆 | Gemma 4 26B A4B | 262K | 📝🖼️🎬 | [↗](https://openrouter.ai/google/gemma-4-26b-a4b-it-20260403) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #1 🔥 | Lyria 4 | 1M | 📝🔊 | [↗](https://openrouter.ai/google/lyria-4-20261215) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #4 🔥 | Toolcall Fast | 100K | 📝 | [↗](https://openrouter.ai/scaledown/toolcall-fast-20261215) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #14 🔥 | Recursive: Flint Latest | 262K | 📝 | [↗](https://openrouter.ai/~recursive/flint-latest) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #15 🔥 | Flint 1.1 | 262K | 📝 | [↗](https://openrouter.ai/recursive/flint-v1.1-20261202) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #19 🔥 | Toolcall | 1M | 📝 | [↗](https://openrouter.ai/scaledown/toolcall-20261201) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #59 🔥 | LiquidAI: LFM3-1.7B | 262K | 📝 | [↗](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #86 🔥 | Nemotron 3.5 Super VL | 1M | 📝🖼️🎬 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #168 🔥 | Z.ai: GLM Latest | 1M | 📝 | [↗](https://openrouter.ai/~z-ai/glm-latest) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #172 🔥 | Z.ai: GLM 5.3 | 1M | 📝 | [↗](https://openrouter.ai/z-ai/glm-5.3-20260816) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #184 🔥 | Nemotron 3.5 Lightning | 1M | 📝 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-lightning-20260807) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #236 🔥 | Nemotron 3 Ultra | 1M | 📝 | [↗](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b-20260604) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #255 🔥 | Nemotron 3 Nano Omni | 256K | 📝🖼️🎬🔊 | [↗](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #290 🔥 | Lyria 3 Pro Preview | 1M | 📝🖼️🔊 | [↗](https://openrouter.ai/google/lyria-3-pro-preview-20260330) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #291 🔥 | Lyria 3 Clip Preview | 1M | 📝🖼️🔊 | [↗](https://openrouter.ai/google/lyria-3-clip-preview-20260330) |
+| <img src="https://www.google.com/s2/favicons?domain=openrouter.ai&sz=32" width="16" valign="middle"> [OpenRouter](docs/providers/openrouter.md) | #472 🔥 | Free Models Router | 200K | 📝🖼️ | [↗](https://openrouter.ai/openrouter/free) |
 | <img src="https://www.google.com/s2/favicons?domain=tokenrouter.com&sz=32" width="16" valign="middle"> [TokenRouter](docs/providers/tokenrouter.md) | — | deepseek-v4.1-flash-1017-free | — | 📝 | [↗](https://tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/) |
+| <img src="https://www.google.com/s2/favicons?domain=tokenrouter.com&sz=32" width="16" valign="middle"> [TokenRouter](docs/providers/tokenrouter.md) | — | deepseek-v4.1-flash-1214-free | — | 📝 | [↗](https://tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1214-free/) |
+| <img src="https://www.google.com/s2/favicons?domain=tokenrouter.com&sz=32" width="16" valign="middle"> [TokenRouter](docs/providers/tokenrouter.md) | — | glm-5.3-flash-free | — | 📝 | [↗](https://tokenrouter.com/models/z-ai/glm-5.3-flash-free/) |
 
 Rank: 🏆 [LMArena](https://llmarena.ai) text-leaderboard rank · 🔥 [OpenRouter](https://openrouter.ai) weekly usage rank · — unranked
 
@@ -55,25 +58,25 @@ Rate limits are rarely published; see provider pages. API compatibility: OpenRou
 
 | Provider | Amount | Requirement | Verified | Claim |
 |---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=cerebras.ai&sz=32" width="16" valign="middle"> [Cerebras Inference](docs/providers/cerebras.md) | $5 once | New users | 2026-12-14 | [Claim](https://cloud.cerebras.ai) |
-| <img src="https://www.google.com/s2/favicons?domain=fireworks.ai&sz=32" width="16" valign="middle"> [Fireworks AI](docs/providers/fireworks.md) | $1 once | New users | 2026-12-14 | [Claim](https://fireworks.ai/pricing) |
-| <img src="https://www.google.com/s2/favicons?domain=huggingface.co&sz=32" width="16" valign="middle"> [Hugging Face Inference Providers](docs/providers/huggingface.md) | $0.1/mo ♻️ | Account | 2026-12-14 | [Claim](https://huggingface.co) |
-| <img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=32" width="16" valign="middle"> [Mistral AI](docs/providers/mistral.md) | $10/mo ♻️ | Account | 2026-12-14 | [Claim](https://mistral.ai/pricing) |
-| <img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=32" width="16" valign="middle"> [Mistral AI](docs/providers/mistral.md) | $5.99/mo ♻️ | New users · 🎓 Student · 💳 Card | 2026-12-14 | [Claim](https://mistral.ai/pricing) |
-| <img src="https://www.google.com/s2/favicons?domain=platform.kimi.com&sz=32" width="16" valign="middle"> [Moonshot AI (Kimi Open Platform)](docs/providers/moonshot.md) | 15 USD once | New users | 2026-12-14 | [Claim](https://platform.kimi.com/console) |
+| <img src="https://www.google.com/s2/favicons?domain=cerebras.ai&sz=32" width="16" valign="middle"> [Cerebras Inference](docs/providers/cerebras.md) | $5 once | New users | 2026-12-16 | [Claim](https://cloud.cerebras.ai) |
+| <img src="https://www.google.com/s2/favicons?domain=fireworks.ai&sz=32" width="16" valign="middle"> [Fireworks AI](docs/providers/fireworks.md) | $1 once | New users | 2026-12-16 | [Claim](https://fireworks.ai/pricing) |
+| <img src="https://www.google.com/s2/favicons?domain=huggingface.co&sz=32" width="16" valign="middle"> [Hugging Face Inference Providers](docs/providers/huggingface.md) | $0.1/mo ♻️ | Account | 2026-12-16 | [Claim](https://huggingface.co) |
+| <img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=32" width="16" valign="middle"> [Mistral AI](docs/providers/mistral.md) | $10/mo ♻️ | Account | 2026-12-16 | [Claim](https://mistral.ai/pricing) |
+| <img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=32" width="16" valign="middle"> [Mistral AI](docs/providers/mistral.md) | $5.99/mo ♻️ | New users · 🎓 Student · 💳 Card | 2026-12-16 | [Claim](https://mistral.ai/pricing) |
+| <img src="https://www.google.com/s2/favicons?domain=platform.kimi.com&sz=32" width="16" valign="middle"> [Moonshot AI (Kimi Open Platform)](docs/providers/moonshot.md) | 15 USD once | New users | 2026-12-16 | [Claim](https://platform.kimi.com/console) |
 | <img src="https://www.google.com/s2/favicons?domain=siliconflow.com&sz=32" width="16" valign="middle"> [SiliconFlow](docs/providers/siliconflow.md) | 16 USD once | Account | 2026-09-21 | [Claim](https://cloud.siliconflow.cn) |
 | <img src="https://www.google.com/s2/favicons?domain=siliconflow.com&sz=32" width="16" valign="middle"> [SiliconFlow](docs/providers/siliconflow.md) | 14 USD once | New users | 2026-11-24 | [Claim](https://cloud.siliconflow.cn) |
 | <img src="https://www.google.com/s2/favicons?domain=cloud.tencent.com&sz=32" width="16" valign="middle"> [Tencent Hunyuan](docs/providers/tencent-hunyuan.md) | First activation of the Hunyuan text ser… | New users | 2026-09-21 | [Claim](https://console.cloud.tencent.com) |
-| <img src="https://www.google.com/s2/favicons?domain=bigmodel.cn&sz=32" width="16" valign="middle"> [Zhipu AI (BigModel)](docs/providers/zhipu.md) | Invited new users receive a "2500 万 Toke… | New users | 2026-12-14 | [Claim](https://bigmodel.cn/console) |
-| <img src="https://www.google.com/s2/favicons?domain=bigmodel.cn&sz=32" width="16" valign="middle"> [Zhipu AI (BigModel)](docs/providers/zhipu.md) | 58 USD/mo ♻️ | Account | 2026-12-14 | [Claim](https://bigmodel.cn/console) |
+| <img src="https://www.google.com/s2/favicons?domain=bigmodel.cn&sz=32" width="16" valign="middle"> [Zhipu AI (BigModel)](docs/providers/zhipu.md) | Invited new users receive a "2500 万 Toke… | New users | 2026-12-16 | [Claim](https://bigmodel.cn/console) |
+| <img src="https://www.google.com/s2/favicons?domain=bigmodel.cn&sz=32" width="16" valign="middle"> [Zhipu AI (BigModel)](docs/providers/zhipu.md) | 58 USD/mo ♻️ | Account | 2026-12-16 | [Claim](https://bigmodel.cn/console) |
 
 # 💻 Best Free Models for Coding
 
 > ℹ️ Free models that support tool calling — the practical proxy for coding agents. **Not a formal benchmark.**
 
-🥇 **[Gemma 4 31B](https://openrouter.ai/google/gemma-4-31b-it-20260402)** · 262K ctx · 📝🖼️🎬🛠️👁️🧠 · #84 🏆 · OpenRouter  
-🥈 **[Gemma 4 26B A4B](https://openrouter.ai/google/gemma-4-26b-a4b-it-20260403)** · 262K ctx · 📝🖼️🎬🛠️👁️🧠 · #107 🏆 · OpenRouter  
-🥉 **[Muse Ember 1.1](https://openrouter.ai/meta/muse-ember-1.1-20261208)** · 1M ctx · 📝🖼️🎬🔊🛠️👁️🧠 · #5 🔥 · OpenRouter
+🥇 **[Gemma 4 31B](https://openrouter.ai/google/gemma-4-31b-it-20260402)** · 262K ctx · 📝🖼️🎬🛠️👁️🧠 · #86 🏆 · OpenRouter  
+🥈 **[Gemma 4 26B A4B](https://openrouter.ai/google/gemma-4-26b-a4b-it-20260403)** · 262K ctx · 📝🖼️🎬🛠️👁️🧠 · #109 🏆 · OpenRouter  
+🥉 **[Toolcall Fast](https://openrouter.ai/scaledown/toolcall-fast-20261215)** · 100K ctx · 📝🛠️ · #4 🔥 · OpenRouter
 
 <details>
 <summary><b>More tool-calling free models (11)</b></summary>
@@ -98,14 +101,13 @@ Rate limits are rarely published; see provider pages. API compatibility: OpenRou
 
 > ℹ️ Free models exposing a reasoning parameter — the practical proxy for reasoning. **Not a formal benchmark.**
 
-🥇 **[Gemma 4 31B](https://openrouter.ai/google/gemma-4-31b-it-20260402)** · 262K ctx · 📝🖼️🎬🛠️👁️🧠 · #84 🏆 · OpenRouter  
-🥈 **[Gemma 4 26B A4B](https://openrouter.ai/google/gemma-4-26b-a4b-it-20260403)** · 262K ctx · 📝🖼️🎬🛠️👁️🧠 · #107 🏆 · OpenRouter  
-🥉 **[Muse Ember 1.1](https://openrouter.ai/meta/muse-ember-1.1-20261208)** · 1M ctx · 📝🖼️🎬🔊🛠️👁️🧠 · #5 🔥 · OpenRouter
+🥇 **[Gemma 4 31B](https://openrouter.ai/google/gemma-4-31b-it-20260402)** · 262K ctx · 📝🖼️🎬🛠️👁️🧠 · #86 🏆 · OpenRouter  
+🥈 **[Gemma 4 26B A4B](https://openrouter.ai/google/gemma-4-26b-a4b-it-20260403)** · 262K ctx · 📝🖼️🎬🛠️👁️🧠 · #109 🏆 · OpenRouter  
+🥉 **[Recursive: Flint Latest](https://openrouter.ai/~recursive/flint-latest)** · 262K ctx · 📝🛠️🧠 · #14 🔥 · OpenRouter
 
 <details>
-<summary><b>More reasoning free models (10)</b></summary>
+<summary><b>More reasoning free models (9)</b></summary>
 
-- [Recursive: Flint Latest](https://openrouter.ai/~recursive/flint-latest) — 262K
 - [Flint 1.1](https://openrouter.ai/recursive/flint-v1.1-20261202) — 262K
 - [LiquidAI: LFM3-1.7B](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) — 262K
 - [Nemotron 3.5 Super VL](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) — 1M
@@ -122,13 +124,16 @@ Rate limits are rarely published; see provider pages. API compatibility: OpenRou
 
 # 🕒 Recently Changed
 
-2026-12-14: New free model: z-ai/glm-5.3:free (openrouter)  
-2026-12-14: New free model: ~z-ai/glm-latest:free (openrouter)  
-2026-12-14: DeepInfra: watch page changed: https://deepinfra.com  
-2026-12-14: DeepSeek: watch page changed: https://api-docs.deepseek.com/zh-cn/quick_start/pricing  
-2026-12-14: Groq: watch page changed: https://console.groq.com/docs/rate-limits  
-2026-12-14: Mistral AI: watch page changed: https://mistral.ai/pricing  
-2026-12-14: Moonshot AI (Kimi Open Platform): watch page changed: https://platform.kimi.com/docs/guide/account-and-payments
+2026-12-16: New free model: google/lyria-4 (openrouter)  
+2026-12-16: New free model: scaledown/toolcall-fast:free (openrouter)  
+2026-12-16: New free model: deepseek/deepseek-v4.1-flash-1214-free (tokenrouter)  
+2026-12-16: New free model: z-ai/glm-5.3-flash-free (tokenrouter)  
+2026-12-16: Free model removed: meta/muse-ember-1.1:free (openrouter)  
+2026-12-16: DeepInfra: watch page changed: https://deepinfra.com  
+2026-12-16: Fireworks AI: watch page changed: https://fireworks.ai/pricing  
+2026-12-16: Hugging Face Inference Providers: watch page changed: https://huggingface.co/docs/inference-providers/pricing  
+2026-12-16: NVIDIA Build (NIM APIs): watch page changed: https://build.nvidia.com/  
+2026-12-16: SiliconFlow: watch page changed: https://siliconflow.com
 
 Full history in [CHANGELOG.md](CHANGELOG.md).
 
