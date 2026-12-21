@@ -19,20 +19,20 @@ Multi-provider LLM API router. Aggregates hundreds of models behind an OpenAI-co
 |---|---|---|---|---|
 | Gemma 4 31B | #86 🏆 | 262K | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/google/gemma-4-31b-it-20260402) |
 | Gemma 4 26B A4B | #109 🏆 | 262K | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/google/gemma-4-26b-a4b-it-20260403) |
-| Lyria 4 | #1 🔥 | 1M | 📝🔊 | [↗](https://openrouter.ai/google/lyria-4-20261215) |
-| Toolcall Fast | #3 🔥 | 100K | 📝🛠️ | [↗](https://openrouter.ai/scaledown/toolcall-fast-20261215) |
-| Recursive: Flint Latest | #13 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/~recursive/flint-latest) |
-| Flint 1.1 | #14 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/recursive/flint-v1.1-20261202) |
-| Toolcall | #18 🔥 | 1M | 📝🛠️ | [↗](https://openrouter.ai/scaledown/toolcall-20261201) |
-| LiquidAI: LFM3-1.7B | #58 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) |
-| Nemotron 3.5 Super VL | #85 🔥 | 1M | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) |
-| Z.ai: GLM Latest | #167 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/~z-ai/glm-latest) |
-| Z.ai: GLM 5.3 | #171 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/z-ai/glm-5.3-20260816) |
-| Nemotron 3.5 Lightning | #183 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-lightning-20260807) |
-| Nemotron 3 Ultra | #235 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b-20260604) |
-| Nemotron 3 Nano Omni | #254 🔥 | 256K | 📝🖼️🎬🔊🛠️👁️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428) |
-| Lyria 3 Pro Preview | #289 🔥 | 1M | 📝🖼️🔊👁️ | [↗](https://openrouter.ai/google/lyria-3-pro-preview-20260330) |
-| Lyria 3 Clip Preview | #290 🔥 | 1M | 📝🖼️🔊👁️ | [↗](https://openrouter.ai/google/lyria-3-clip-preview-20260330) |
+| Lyria 4 | #3 🔥 | 1M | 📝🔊 | [↗](https://openrouter.ai/google/lyria-4-20261215) |
+| Toolcall Fast | #5 🔥 | 100K | 📝🛠️ | [↗](https://openrouter.ai/scaledown/toolcall-fast-20261215) |
+| Recursive: Flint Latest | #16 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/~recursive/flint-latest) |
+| Flint 1.1 | #17 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/recursive/flint-v1.1-20261202) |
+| Toolcall | #21 🔥 | 1M | 📝🛠️ | [↗](https://openrouter.ai/scaledown/toolcall-20261201) |
+| LiquidAI: LFM3-1.7B | #61 🔥 | 262K | 📝🛠️🧠 | [↗](https://openrouter.ai/liquid/lfm-3-1.7b-20261106) |
+| Nemotron 3.5 Super VL | #88 🔥 | 1M | 📝🖼️🎬🛠️👁️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-super-vl-20261015) |
+| Z.ai: GLM Latest | #168 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/~z-ai/glm-latest) |
+| Z.ai: GLM 5.3 | #172 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/z-ai/glm-5.3-20260816) |
+| Nemotron 3.5 Lightning | #184 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3.5-lightning-20260807) |
+| Nemotron 3 Ultra | #236 🔥 | 1M | 📝🛠️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b-20260604) |
+| Nemotron 3 Nano Omni | #255 🔥 | 256K | 📝🖼️🎬🔊🛠️👁️🧠 | [↗](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428) |
+| Lyria 3 Pro Preview | #290 🔥 | 1M | 📝🖼️🔊👁️ | [↗](https://openrouter.ai/google/lyria-3-pro-preview-20260330) |
+| Lyria 3 Clip Preview | #291 🔥 | 1M | 📝🖼️🔊👁️ | [↗](https://openrouter.ai/google/lyria-3-clip-preview-20260330) |
 | Free Models Router | #471 🔥 | 200K | 📝🖼️🛠️👁️🧠 | [↗](https://openrouter.ai/openrouter/free) |
 
 Rank: 🏆 [LMArena](https://llmarena.ai) text-leaderboard rank · 🔥 [OpenRouter](https://openrouter.ai) weekly usage rank · — unranked
@@ -110,5 +110,5 @@ Risk tags: ♾️ Permanent Free Tier
 
 ## Last Verified
 
-- Provider: 2026-12-17
+- Provider: 2026-12-18
 - Offer `openrouter-free-models`: 2026-10-20 ⚠️ stale

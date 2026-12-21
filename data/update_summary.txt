@@ -1,4 +1,4 @@
-date: 2026-12-17
+date: 2026-12-18
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
@@ -7,6 +7,6 @@ models: 645
 free_models: 20
 changes: 4
 change: DeepInfra: watch page changed: https://deepinfra.com
-change: Fireworks AI: watch page changed: https://fireworks.ai/pricing
-change: Hugging Face Inference Providers: watch page changed: https://huggingface.co/docs/inference-providers/pricing
+change: Mistral AI: watch page changed: https://mistral.ai/pricing
+change: NVIDIA Build (NIM APIs): watch page changed: https://build.nvidia.com/
 change: Together AI: watch page changed: https://www.together.ai/pricing
