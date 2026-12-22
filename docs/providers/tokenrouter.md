@@ -8,8 +8,8 @@ AI model router (tokenrouter.com) exposing OpenAI-, Anthropic- and Gemini-compat
 
 ## Current Free Offers
 
-- **TokenRouter Free Models (3 models)** — type `free_tier`, value —, status `active`, confidence `official`
-  - 3 models with '-free' suffix in the id (e.g. deepseek/deepseek-v4.1-flash-1214-free) listed on the official models page. Context length and pricing are not published on that page and remain unknown.
+- **TokenRouter Free Models (1 model)** — type `free_tier`, value —, status `active`, confidence `official`
+  - 1 model with '-free' suffix in the id (e.g. deepseek/deepseek-v4.1-flash-1214-free) listed on the official models page. Context length and pricing are not published on that page and remain unknown.
   - Claim: https://tokenrouter.com/models
   - Source: https://tokenrouter.com/models
 
@@ -17,9 +17,7 @@ AI model router (tokenrouter.com) exposing OpenAI-, Anthropic- and Gemini-compat
 
 | Model | Rank | Ctx | Caps | Link |
 |---|---|---|---|---|
-| deepseek-v4.1-flash-1017-free | — | — | 📝 | [↗](https://tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/) |
 | deepseek-v4.1-flash-1214-free | — | — | 📝 | [↗](https://tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1214-free/) |
-| glm-5.3-flash-free | — | — | 📝 | [↗](https://tokenrouter.com/models/z-ai/glm-5.3-flash-free/) |
 
 Rank: 🏆 [LMArena](https://llmarena.ai) text-leaderboard rank · 🔥 [OpenRouter](https://openrouter.ai) weekly usage rank · — unranked
 
@@ -44,7 +42,7 @@ _No officially published rate-limit numbers recorded for free usage._
 
 ## Pros
 
-- 3 free model(s) available
+- 1 free model(s) available
 - multi-format API (openai, anthropic, gemini)
 
 ## Cons
@@ -86,5 +84,5 @@ Risk tags: ♾️ Permanent Free Tier
 
 ## Last Verified
 
-- Provider: 2026-12-18
-- Offer `tokenrouter-free-models`: 2026-12-18
+- Provider: 2026-12-22
+- Offer `tokenrouter-free-models`: 2026-12-22
