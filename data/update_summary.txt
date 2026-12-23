@@ -1,16 +1,14 @@
-date: 2026-12-22
+date: 2026-12-23
 providers: 19
 offers: 18
 offers_by_status: {'active': 14, 'expired': 1, 'uncertain': 3}
 offers_by_confidence: {'official': 18}
-models: 669
+models: 671
 free_models: 19
-changes: 8
-change: New free model: prime-intellect/intellect-4:free (openrouter)
-change: Free model removed: deepseek/deepseek-v4.1-flash-1017-free (tokenrouter)
-change: Free model removed: z-ai/glm-5.3-flash-free (tokenrouter)
-change: Cerebras Inference: watch page changed: https://inference-docs.cerebras.ai/support/pricing
+changes: 6
+change: New free model: particle-ai/particle-1:free (openrouter)
+change: Free model removed: scaledown/toolcall-fast:free (openrouter)
 change: DeepInfra: watch page changed: https://deepinfra.com
 change: Fireworks AI: watch page changed: https://fireworks.ai/pricing
+change: Mistral AI: watch page changed: https://mistral.ai/pricing
 change: SiliconFlow: watch page changed: https://siliconflow.com
-change: Together AI: watch page changed: https://www.together.ai/pricing
