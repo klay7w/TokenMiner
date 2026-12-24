@@ -77,5 +77,5 @@ _Insufficient evidence to recommend._
 
 ## Last Verified
 
-- Provider: 2026-12-23
-- Offer `huggingface-monthly-credits`: 2026-12-23
+- Provider: 2026-12-24
+- Offer `huggingface-monthly-credits`: 2026-12-24
